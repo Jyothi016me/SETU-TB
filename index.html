@@ -1,0 +1,233 @@
+<!DOCTYPE html><html>
+<head>
+    <title>SetuTB - TB Screening System</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f6fa;
+        color: #333;
+        <script scr="script.js">>/script>
+    }
+
+    /* Header */
+    header {
+        background: linear-gradient(135deg, #087e9e, #123c69);
+        color: white;
+        text-align: center;
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    /* Navigation */
+    nav {
+        background-color: #123c69;
+        padding: 18px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 12px;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #55d6e8;
+    }
+
+    /* Sections */
+    section {
+        padding: 65px 20px;
+        text-align: center;
+        min-height: 230px;
+        scroll-margin-top: 65px;
+    }
+
+    section h2 {
+        color: #087e9e;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    section p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    /* Home */
+    #home-content {
+        background-color: white;
+        padding: 90px 20px;
+    }
+
+    /* Dashboard */
+    #dashboard {
+        background-color: #e5f4fa;
+    }
+
+    .cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        width: 220px;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px #00000015;
+    }
+
+    .card h3 {
+        color: #087e9e;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    /* Forms */
+    input {
+        padding: 12px;
+        margin: 10px;
+        width: 250px;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+    }
+
+    /* Buttons */
+    button {
+        background-color: #087e9e;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background-color: #123c69;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #123c69;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+        nav a {
+            display: inline-block;
+            margin: 8px;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+    }
+
+</style>
+
+</head><body><header>
+    <h1>SetuTB</h1>
+    <p>AI-Based TB Screening and Referral Tracking System</p>
+</header><nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#screening">Screening</a>
+    <a href="#referral">Referral</a>
+    <a href="#login">Login</a>
+</nav><section id="home">
+    <div id="home-content">
+        <h2>Welcome to SetuTB</h2>
+        <p>Smart TB Screening and Patient Follow-up System.</p>
+        <button onclick="location.href='#screening'">Get Started</button>
+    </div>
+</section><section id="about">
+    <h2>About SetuTB</h2>
+    <p>
+        SetuTB is an offline-first proposed system
+        for TB screening and referral tracking.
+        It helps clinics manage screening records
+        and follow-up activities.
+    </p>
+</section><section id="dashboard">
+    <h2>Dashboard</h2><div class="cards">
+
+    <div class="card">
+        <h3>Total Patients</h3>
+        <p>0</p>
+    </div>
+
+    <div class="card">
+        <h3>X-rays Screened</h3>
+        <p>0</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending Referrals</h3>
+        <p>0</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed Referrals</h3>
+        <p>0</p>
+    </div>
+
+</div>
+
+</section><section id="screening">
+    <h2>TB Screening</h2>
+    <p>Upload a chest X-ray for the screening demonstration.</p><input type="file" accept="image/*">
+<br>
+<button>Upload Image</button>
+
+<p>AI screening results require a validated model and clinician review.</p>
+
+</section><section id="referral">
+    <h2>Referral Tracking</h2>
+    <p>Manage and track patient referral status.</p>
+    <p>Pending | Test Completed | Closed</p>
+</section><section id="login">
+    <h2>Login</h2><input type="text" placeholder="Username">
+<br>
+
+<input type="password" placeholder="Password">
+<br>
+
+<button>Login</button>
+
+</section><footer>
+    <p>© 2026 SetuTB | AI-Based TB Screening System</p>
+</footer></body>
+</html>
